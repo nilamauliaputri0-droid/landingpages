@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Orange Portfolio Landing Page</title>
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#f97316', // orange-500
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="font-sans text-gray-700 scroll-smooth">
+
+<!-- HEADER -->
+<header class="fixed top-0 left-0 w-full bg-white shadow z-50">
+  <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+    <h1 class="text-2xl font-bold text-primary">OrangePort</h1>
+    <nav class="hidden md:flex space-x-6 font-medium">
+      <a href="#home" class="hover:text-primary">Home</a>
+      <a href="#about" class="hover:text-primary">About</a>
+      <a href="#services" class="hover:text-primary">Services</a>
+      <a href="#projects" class="hover:text-primary">Project</a>
+      <a href="#pricing" class="hover:text-primary">Pricing</a>
+      <a href="#contact" class="hover:text-primary">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HOME -->
+<section id="home" class="pt-24 min-h-screen bg-gradient-to-r from-orange-100 to-orange-50 flex items-center">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 px-6">
+    <div>
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+        Build Your <span class="text-primary">Professional Portfolio</span>
+      </h2>
+      <p class="mb-6 text-lg">
+        Landing page modern, responsif, dan profesional untuk personal brand dan bisnis Anda.
+      </p>
+      <button class="bg-primary text-white px-6 py-3 rounded-lg hover:bg-orange-600 transition">
+        Get Started
+      </button>
+    </div>
+    <img class="rounded-xl shadow-lg" src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Hero">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 px-6">
+    <img class="rounded-xl" src="https://images.unsplash.com/photo-1552664730-d307ca884978" alt="About">
+    <div>
+      <h3 class="text-3xl font-bold mb-4 text-primary">About Us</h3>
+      <p>
+        Kami fokus membangun website modern dengan performa tinggi, desain profesional,
+        dan teknologi terbaru.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-12 text-primary">Services</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h4 class="font-bold text-xl mb-2">Web Design</h4>
+        <p>Desain modern, clean, dan user friendly.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h4 class="font-bold text-xl mb-2">Development</h4>
+        <p>Website cepat, aman, dan responsif.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <h4 class="font-bold text-xl mb-2">Branding</h4>
+        <p>Bangun identitas digital profesional.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-12 text-primary">Features</h3>
+    <div class="grid md:grid-cols-4 gap-6">
+      <div class="p-6 border rounded-lg">Responsive</div>
+      <div class="p-6 border rounded-lg">Fast Loading</div>
+      <div class="p-6 border rounded-lg">Modern UI</div>
+      <div class="p-6 border rounded-lg">SEO Friendly</div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-20 bg-gray-50">
+  <div class="max-w-7xl mx-auto px-6">
+    <h3 class="text-3xl font-bold text-center mb-12 text-primary">Projects</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <img class="rounded-lg" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+      <img class="rounded-lg" src="https://images.unsplash.com/photo-1509395176047-4a66953fd231">
+      <img class="rounded-lg" src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4">
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-6 text-center">
+    <h3 class="text-3xl font-bold mb-12 text-primary">Our Team</h3>
+    <div class="grid md:grid-cols-3 gap-8">
+      <div>
+        <img class="rounded-full mx-auto mb-4" src="https://randomuser.me/api/portraits/men/32.jpg">
+        <h4 class="font-bold">John Doe</h4>
+        <p>Developer</p>
+      </div>
+      <div>
+        <img class="rounded-full mx-auto mb-4" src="https://randomuser.me/api/portraits/women/44.jpg">
+        <h4 class="font-bold">Jane Smith</h4>
+        <p>Designer</p>
+      </div>
+      <div>
+        <img class="rounded-full mx-auto mb-4" src="https://randomuser.me/api/portraits/men/76.jpg">
+        <h4 class="font-bold">Alex</h4>
+        <p>Marketing</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<sect
